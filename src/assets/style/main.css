@@ -1,0 +1,21 @@
+.sidebar-scroll {
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #000 #f1f1f1;
+}
+
+.sidebar-input {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+
+
+
+
+
+
+
+
